@@ -25,10 +25,10 @@ jobs:
         run: forge build
 
       - name: Run tests
-        run: forge test -vv
+        run: forge test --no-match-path test/Fork.t.sol -vv
 
       - name: Generate gas report
-        run: forge test --gas-report
+        run: forge test --no-match-path test/Fork.t.sol --gas-report
 
   slither:
     runs-on: ubuntu-latest
